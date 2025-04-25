@@ -26,4 +26,6 @@ nav:
       - Introducción: Workflow de Aprobación/in
 [intro.md](https://github.com/user-attachments/files/19917874/intro.md)
 tro.md  
-      - Pedidos: Pedidos/intro.md
+      - Pedidos: Ped
+[INC1319892_Solución.docx](https://github.com/user-attachments/files/19917876/INC1319892_Solucion.docx)
+idos/intro.md
