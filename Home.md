@@ -1,4 +1,4 @@
-site_name: Base de Conocimiento
+site_name: Knowledge Base
 theme:
   name: material
 
@@ -23,4 +23,7 @@ nav:
   - Coupa:
       - Introducción: Coupa/intro.md
   - Workflow de Aprobación:
-      - Introducción: Workflow de Aprobación/intro.md
+      - Introducción: Workflow de Aprobación/in
+[intro.md](https://github.com/user-attachments/files/19917874/intro.md)
+tro.md  
+      - Pedidos: Pedidos/intro.md
