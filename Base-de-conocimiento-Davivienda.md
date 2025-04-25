@@ -1,6 +1,6 @@
 Welcome to the prueba-KB wiki!
 
 # Peoplesoft
-Estos son los modulos de people soft
+Estos son los modulos de peoplesoft
 ## Modulos Principales
 ### Modulos financieros
